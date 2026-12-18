@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ООТП ч.2 — Подготовка к экзамену</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Общие маркеры стрелок для SVG-диаграмм -->
+  <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+    <defs>
+      <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,1 L9,5 L0,9 z" fill="currentColor"/>
+      </marker>
+      <marker id="arr-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,1 L9,5 L0,9 z" fill="#2563eb"/>
+      </marker>
+      <marker id="arr-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+        <path d="M1,1 L9,5 L1,9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      </marker>
+      <marker id="arr-grn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,1 L9,5 L0,9 z" fill="#0d9488"/>
+      </marker>
+    </defs>
+  </svg>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="btnMenu" class="icon-btn mobile-only" title="Меню">☰</button>
+      <div class="brand" id="goHome" role="button" tabindex="0">
+        <span class="brand-badge">ООТП 2</span>
+        <span class="brand-title">Подготовка к экзамену</span>
+      </div>
+    </div>
+
+    <nav class="top-nav">
+      <button class="nav-btn active" data-view="dashboard">Обзор</button>
+      <button class="nav-btn" data-view="exam">Экзамен</button>
+      <button class="nav-btn" data-view="flashcards">Карточки</button>
+      <button class="nav-btn" data-view="mistakes">Ошибки <span id="mistakeBadge" class="badge-count hidden">0</span></button>
+      <button class="nav-btn" data-view="compare">Не перепутай</button>
+    </nav>
+
+    <div class="topbar-right">
+      <button id="btnTheme" class="icon-btn" title="Сменить тему">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-controls">
+        <input id="searchInput" type="search" placeholder="Поиск по 52 вопросам и терминам..." autocomplete="off">
+        <div class="sort-row">
+          <button class="pill-btn active" data-sort="num">1–52</button>
+          <button class="pill-btn" data-sort="mod">По темам</button>
+          <button class="pill-btn" data-filter="all" id="btnOnlyLoaded" title="Показать только загруженные">Все</button>
+        </div>
+        <div class="progress-mini">
+          <div class="progress-mini-text">
+            <span>Освоено: <strong id="sideMastered">0</strong>/52</span>
+            <span id="sidePct">0%</span>
+          </div>
+          <div class="bar"><div class="bar-fill" id="sideBarFill"></div></div>
+        </div>
+      </div>
+      <div id="questionList" class="q-list"></div>
+    </aside>
+
+    <div id="sidebarOverlay" class="sidebar-overlay hidden"></div>
+
+    <main id="main" class="main">
+      <!-- Динамический контент рендерится из app.js -->
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- Схемы и движок -->
+  <script src="diagrams.js"></script>
+  <script src="data-1.js"></script>
+  <script src="data-2.js"></script>
+  <script src="data-3.js"></script>
+  <script src="data-4.js"></script>
+  <script src="data-1.js"></script>
+  <script src="data-2.js"></script>
+  <script src="data-3.js"></script>
+  <script src="data-4.js"></script>
+  <script src="theory-1.js"></script>
+  <script src="theory-2.js"></script>
+  <script src="theory-3.js"></script>
+  <script src="theory-4.js"></script>
+  <script src="app.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
