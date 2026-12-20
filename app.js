@@ -306,6 +306,7 @@ function renderView() {
   if (activeView === "flashcards") return renderFlashcards(main);
   if (activeView === "mistakes") return renderMistakes(main);
   if (activeView === "compare") return renderCompare(main);
+  if (activeView === "cheats") return window.renderAllCheats(main);
 }
 
 /* ---------- DASHBOARD ---------- */
@@ -374,6 +375,7 @@ function renderDashboard(main) {
   });
   document.getElementById("dStartExam").addEventListener("click", () => goToView("exam"));
   document.getElementById("dOpenFlash").addEventListener("click", () => goToView("flashcards"));
+  document.getElementById("dOpenCheats").addEventListener("click", () => goToView("cheats"));
   main.querySelectorAll("[data-open]").forEach(b => b.addEventListener("click", () => openQuestion(b.dataset.open)));
   main.querySelectorAll("[data-modquiz]").forEach(b => b.addEventListener("click", () => startModuleQuiz(b.dataset.modquiz)));
 
