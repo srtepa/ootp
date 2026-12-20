@@ -1069,5 +1069,109 @@ window.DIAGRAMS = {
       <text x="252" y="166" text-anchor="middle" class="dg-ta">Вопрос 51</text>
       <text x="651" y="166" text-anchor="middle" class="dg-tt">Вопрос 52</text>
     </svg>`
+  },
+
+  "domain-model": {
+    title: "Доменная модель: Виртуальный книжный магазин",
+    caption: "Рис. 13.1 — Модель предметной области (только понятия бизнеса и направленные ассоциации Directed Association).",
+    svg: `<svg class="dg-svg" viewBox="0 0 820 400">
+      <!-- Связи (рисуем до плашек, чтобы линии аккуратно подходили к блокам) -->
+      <!-- 1. Покупатель -> Каталог -->
+      <line x1="176" y1="134" x2="328" y2="72" class="dg-line" marker-end="url(#dg-arr-o)"/>
+      <!-- 2. Покупатель -> Корзина -->
+      <line x1="176" y1="158" x2="328" y2="194" class="dg-line" marker-end="url(#dg-arr-o)"/>
+      <!-- 3. Покупатель -> Заказ -->
+      <line x1="142" y1="184" x2="328" y2="308" class="dg-line" marker-end="url(#dg-arr-o)"/>
+      <!-- 4. Администратор -> Заказ -->
+      <line x1="176" y1="336" x2="328" y2="336" class="dg-line" marker-end="url(#dg-arr-o)"/>
+      <!-- 5. Книги -> Каталог -->
+      <line x1="644" y1="67" x2="486" y2="67" class="dg-line" marker-end="url(#dg-arr-o)"/>
+      <!-- 6. Книги -> Корзина -->
+      <line x1="644" y1="96" x2="486" y2="184" class="dg-line" marker-end="url(#dg-arr-o)"/>
+      <!-- 7. Книги -> Заказ -->
+      <line x1="644" y1="112" x2="486" y2="304" class="dg-line" marker-end="url(#dg-arr-o)"/>
+      <!-- 8. Корзина -> Заказ -->
+      <line x1="407" y1="234" x2="407" y2="290" class="dg-line" marker-end="url(#dg-arr-o)"/>
+      <!-- 9. Книги -> Автор -->
+      <line x1="732" y1="112" x2="732" y2="166" class="dg-line" marker-end="url(#dg-arr-o)"/>
+      <!-- 10. Книги -> Издательство (огибает слева «Автор») -->
+      <path d="M672,112 C618,168 604,232 674,300" class="dg-line" marker-end="url(#dg-arr-o)"/>
+
+      <!-- Подписи на связях -->
+      <rect x="198" y="94" width="108" height="17" rx="3" class="dg-pill"/>
+      <text x="252" y="107" text-anchor="middle" class="dg-tm">Просматривает</text>
+
+      <rect x="192" y="167" width="120" height="17" rx="3" class="dg-pill"/>
+      <text x="252" y="180" text-anchor="middle" class="dg-tm">Складывает книги</text>
+
+      <rect x="206" y="237" width="58" height="17" rx="3" class="dg-pill"/>
+      <text x="235" y="250" text-anchor="middle" class="dg-tm">Делает</text>
+
+      <rect x="200" y="327" width="104" height="17" rx="3" class="dg-pill"/>
+      <text x="252" y="340" text-anchor="middle" class="dg-tm">Меняет статус</text>
+
+      <rect x="526" y="58" width="78" height="17" rx="3" class="dg-pill"/>
+      <text x="565" y="71" text-anchor="middle" class="dg-tm">Находятся</text>
+
+      <rect x="529" y="131" width="72" height="17" rx="3" class="dg-pill"/>
+      <text x="565" y="144" text-anchor="middle" class="dg-tm">Хранятся</text>
+
+      <rect x="518" y="214" width="76" height="17" rx="3" class="dg-pill"/>
+      <text x="556" y="227" text-anchor="middle" class="dg-tm">Создаётся</text>
+
+      <rect x="358" y="253" width="98" height="17" rx="3" class="dg-pill"/>
+      <text x="407" y="266" text-anchor="middle" class="dg-tm">Оформляется</text>
+
+      <rect x="698" y="130" width="68" height="17" rx="3" class="dg-pill"/>
+      <text x="732" y="143" text-anchor="middle" class="dg-tm">Написал</text>
+
+      <rect x="602" y="258" width="56" height="17" rx="3" class="dg-pill"/>
+      <text x="630" y="271" text-anchor="middle" class="dg-tm">Издаёт</text>
+
+      <!-- Понятия предметной области (8 блоков) -->
+      <!-- Покупатель -->
+      <rect x="24" y="118" width="152" height="66" class="dg-box"/>
+      <rect x="24" y="118" width="152" height="30" class="dg-acc"/>
+      <text x="100" y="138" text-anchor="middle" class="dg-tb">Покупатель</text>
+
+      <!-- Администратор -->
+      <rect x="24" y="302" width="152" height="66" class="dg-box"/>
+      <rect x="24" y="302" width="152" height="30" class="dg-acc"/>
+      <text x="100" y="322" text-anchor="middle" class="dg-tb">Администратор</text>
+
+      <!-- Каталог -->
+      <rect x="330" y="34" width="154" height="66" class="dg-box"/>
+      <rect x="330" y="34" width="154" height="30" class="dg-acc"/>
+      <text x="407" y="54" text-anchor="middle" class="dg-tb">Каталог</text>
+
+      <!-- Корзина -->
+      <rect x="330" y="168" width="154" height="66" class="dg-box"/>
+      <rect x="330" y="168" width="154" height="30" class="dg-acc"/>
+      <text x="407" y="188" text-anchor="middle" class="dg-tb">Корзина</text>
+
+      <!-- Заказ -->
+      <rect x="330" y="292" width="154" height="86" class="dg-box"/>
+      <rect x="330" y="292" width="154" height="30" class="dg-acc"/>
+      <text x="407" y="312" text-anchor="middle" class="dg-tb">Заказ</text>
+      <text x="342" y="343" class="dg-t">Дата</text>
+      <text x="342" y="363" class="dg-t">Статус</text>
+
+      <!-- Книги -->
+      <rect x="644" y="26" width="154" height="86" class="dg-box"/>
+      <rect x="644" y="26" width="154" height="30" class="dg-acc"/>
+      <text x="721" y="46" text-anchor="middle" class="dg-tb">Книги</text>
+      <text x="656" y="77" class="dg-t">Дата_выхода</text>
+      <text x="656" y="97" class="dg-t">цена</text>
+
+      <!-- Автор -->
+      <rect x="666" y="168" width="132" height="66" class="dg-box"/>
+      <rect x="666" y="168" width="132" height="30" class="dg-acc"/>
+      <text x="732" y="188" text-anchor="middle" class="dg-tb">Автор</text>
+
+      <!-- Издательство -->
+      <rect x="644" y="302" width="154" height="66" class="dg-box"/>
+      <rect x="644" y="302" width="154" height="30" class="dg-acc"/>
+      <text x="721" y="322" text-anchor="middle" class="dg-tb">Издательство</text>
+    </svg>`
   }
 };
